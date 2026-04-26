@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Srinjoy | Web Developer</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      text-align: center;
+      font-family: Arial;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: red;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Hi, I'm Srinjoy</h1>
+  <p>I build simple websites for businesses</p>
+
+  <button onclick="showMessage()">Contact Me</button>
+
+  <p id="demo"></p>
+
+  <script>
+    function showMessage() {
+      document.getElementById("demo").innerHTML =
+      "Email me at: <a href='mailto:srinjoybusiness@gmail.com'>srinjoybusiness@gmail.com</a>";
+    }
+  </script>
+
+</body>
+</html>
